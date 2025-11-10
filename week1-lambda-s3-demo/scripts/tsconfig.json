@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "Node16",
+    "moduleResolution": "node16",
+    "strict": true,
+    "esModuleInterop": true,
+    "types": ["node"],
+    "typeRoots": ["../lambda/node_modules/@types"],
+    "baseUrl": ".",
+    "paths": {
+      "esbuild": ["../lambda/node_modules/esbuild"]
+    }
+  },
+  "include": ["build.ts"]
+}
